@@ -15,7 +15,14 @@ st.title("📊 Retail Analytics Dashboard")
 st.markdown("### Analyze sales, profit, customers and regional performance")
 
 # Load Dataset
-df = pd.read_csv("../data/retail_sales_clean.csv")
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+csv_path = BASE_DIR / "data" / "retail_sales_clean.csv"
+
+print(csv_path)
+
+df = pd.read_csv(csv_path)
 df["Order Date"] = pd.to_datetime(df["Order Date"])
 
 

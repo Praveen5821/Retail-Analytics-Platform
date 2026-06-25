@@ -1,6 +1,6 @@
 streamlit
 pandas
 plotly
-
-retail-analytics-platform
-.streamlit.app
+numpy
+matplotlib
+openpyxl
